@@ -404,8 +404,9 @@ struct vfs_ns_cap_data {
  * CAP_NET_ADMIN and CAP_BPF are required to load networking programs.
  */
 #define CAP_BPF			39
+#define CAP_CHECKPOINT_RESTORE	40
 
-#define CAP_LAST_CAP         CAP_BPF
+#define CAP_LAST_CAP         CAP_CHECKPOINT_RESTORE
 
 #define cap_valid(x) ((x) >= 0 && (x) <= CAP_LAST_CAP)
 
